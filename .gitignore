@@ -1,0 +1,7 @@
+backend/.env
+backend/.venv/
+backend/vosk-model-en-us-0.22/
+backend/__pycache__/
+backend/*.pyc
+frontend/node_modules/
+frontend/build/
